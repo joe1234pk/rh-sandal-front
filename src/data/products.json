@@ -614,5 +614,181 @@
     "image": "ilv/ilv-lv-ynbrn.webp",
     "description": "",
     "featured": false
+  },
+  {
+    "id": "ibos-crs-wbrn",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "boss",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ibos/ibos-crs-wbrn.jpg",
+    "description": "Cross-strap sandal in white and brown.",
+    "featured": false
+  },
+  {
+    "id": "ibro-crs-brn",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "brooman",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ibro/ibro-crs-brn.jpg",
+    "description": "Cross-strap sandal in brown.",
+    "featured": false
+  },
+  {
+    "id": "iclu-bw-gry",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "louboutin",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "iclu/iclu-bw-gry.jpg",
+    "description": "Sandal in white and gray.",
+    "featured": false
+  },
+  {
+    "id": "iclu-olv-b",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "louboutin",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "iclu/iclu-olv-b.jpg",
+    "description": "Sandal in olive and black.",
+    "featured": false
+  },
+  {
+    "id": "id-mon-cd",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "dior",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "id/id-mon-cd.jpg",
+    "description": "Monogram sandal with CD buckle.",
+    "featured": false
+  },
+  {
+    "id": "ih-crs-olv",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "hermes",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ih/ih-crs-olv.jpg",
+    "description": "Cross-strap sandal in olive.",
+    "featured": false
+  },
+  {
+    "id": "ih-h-brn",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "hermes",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ih/ih-h-brn.jpg",
+    "description": "H-strap sandal in brown.",
+    "featured": false
+  },
+  {
+    "id": "ih-h-db",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "hermes",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ih/ih-h-db.jpg",
+    "description": "H-strap sandal.",
+    "featured": false
+  },
+  {
+    "id": "ih-h-olv",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "hermes",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ih/ih-h-olv.jpg",
+    "description": "H-strap sandal in olive.",
+    "featured": false
+  },
+  {
+    "id": "ih-h-ostr-brn",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "hermes",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ih/ih-h-ostr-brn.jpg",
+    "description": "H-strap sandal with ostrich texture in brown.",
+    "featured": false
+  },
+  {
+    "id": "ih-mltcrs-b",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "hermes",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ih/ih-mltcrs-b.jpg",
+    "description": "Multi-cross-strap sandal in black.",
+    "featured": false
+  },
+  {
+    "id": "ilv-mon-w",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "lv",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ilv/ilv-mon-w.jpg",
+    "description": "Monogram sandal in white.",
+    "featured": false
+  },
+  {
+    "id": "ilv-rz-b",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "lv",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ilv/ilv-rz-b.jpg",
+    "description": "Thong sandal in black.",
+    "featured": false
+  },
+  {
+    "id": "ilv-rz-nvy",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "lv",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "ilv/ilv-rz-nvy.jpg",
+    "description": "Thong sandal in navy.",
+    "featured": false
+  },
+  {
+    "id": "iver-med-gry",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "versace",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "iver/iver-med-gry.jpg",
+    "description": "Gray sandal with Greek-key detail.",
+    "featured": false
+  },
+  {
+    "id": "iver-med-w",
+    "name": "",
+    "tier1": "sandals",
+    "tier2": "versace",
+    "moq": "30 pairs",
+    "material": "Microfiber leather",
+    "image": "iver/iver-med-w.jpg",
+    "description": "White sandal with Greek-key detail.",
+    "featured": false
   }
 ]

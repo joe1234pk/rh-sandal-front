@@ -3,7 +3,7 @@ export const catalogTaxonomy = {
 		sandals: {
 			label: 'Sandals',
 			visible: true,
-			collections: ['dior', 'hermes', 'lv', 'zara'],
+			collections: ['dior', 'hermes', 'lv', 'zara', 'boss', 'brooman', 'louboutin', 'versace'],
 		}
 		// clogs: {
 		// 	label: 'Clogs',
@@ -25,7 +25,11 @@ export const catalogTaxonomy = {
 		dior: { label: 'Dior' },
 		hermes: { label: 'Hermes' },
 		lv: { label: 'LV' },
-		zara: { label: 'Zara' }
+		zara: { label: 'Zara' },
+		boss: { label: 'Hugo Boss' },
+		brooman: { label: 'Brooman' },
+		louboutin: { label: 'Christian Louboutin' },
+		versace: { label: 'Versace' }
 		// heritage: { label: 'Heritage' },
 		// luxe: { label: 'Luxe' },
 		// dune: { label: 'Dune' },
