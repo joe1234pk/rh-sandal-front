@@ -9,7 +9,7 @@ export default function ProductCard({ product, priority = false }) {
   return (
     <article className="product-card">
       <Link className="product-image-wrap" to={`/product/${product.id}`} aria-label={`View ${modelName}`}>
-        <img src={assetUrl(product.image)} alt={modelName} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : 'auto'} />
+        <img src={assetUrl(product.image)} alt={modelName} loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : 'auto'} />
         <span className="product-category">{getTierLabel('tier1', product.tier1)} / {getTierLabel('tier2', product.tier2)}</span>
         <span className="image-arrow">↗</span>
       </Link>
